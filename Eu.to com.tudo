@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>You are idiot!</title>
+  <style>
+    body {
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      animation: fundo 0.2s infinite alternate;
+    }
+    h1 {
+      font-size: 3em;
+      animation: pisca 0.2s infinite alternate;
+    }
+    @keyframes pisca {
+      from { color: yellow; }
+      to { color: red; }
+    }
+    @keyframes fundo {
+      from { background: black; }
+      to { background: purple; }
+    }
+    img {
+      margin-top: 30px;
+      width: 200px;
+    }
+  </style>
+</head>
+<body>
+  <h1>😃 YOU ARE IDIOT!!! 😃</h1>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Emoji_u1f604.svg/240px-Emoji_u1f604.svg.png" alt="Cara feliz">
+  
+  <audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    // Função para abrir várias janelas pop-up
+    function abrirPopup() {
+      window.open(window.location.href, "", "width=300,height=200");
+    }
+
+    // Abre popups bem rápido
+    setInterval(abrirPopup, 700);
+  </script>
+</body>
+</html>
